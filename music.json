@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Lofi Chill Instrumental",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+  },
+  {
+    "id": 2,
+    "title": "Smooth Jazz Groove",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+  },
+  {
+    "id": 3,
+    "title": "Upbeat Electronic Pop",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+  },
+  {
+    "id": 4,
+    "title": "Deep Bass Synth Track",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+  },
+  {
+    "id": 5,
+    "title": "Chill Out Lounge Music",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+  },
+  {
+    "id": 6,
+    "title": "Short Synth Melody (3 Seconds)",
+    "url": "https://samplelib.com/lib/preview/mp3/sample-3s.mp3"
+  },
+  {
+    "id": 7,
+    "title": "Ambient Electronic Beat (6 Seconds)",
+    "url": "https://samplelib.com/lib/preview/mp3/sample-6s.mp3"
+  },
+  {
+    "id": 8,
+    "title": "Medium Music Composition (9 Seconds)",
+    "url": "https://samplelib.com/lib/preview/mp3/sample-9s.mp3"
+  },
+  {
+    "id": 9,
+    "title": "Extended Synth Loop (12 Seconds)",
+    "url": "https://samplelib.com/lib/preview/mp3/sample-12s.mp3"
+  },
+  {
+    "id": 10,
+    "title": "Full Electronic Instrumental (15 Seconds)",
+    "url": "https://samplelib.com/lib/preview/mp3/sample-15s.mp3"
+  }
+]
